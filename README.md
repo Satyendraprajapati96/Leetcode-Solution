@@ -233,6 +233,7 @@ LeetCode-Solutions/
 | [0290-word-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0402-remove-k-digits) |
+| [0434-number-of-segments-in-a-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0459-repeated-substring-pattern) |
 | [0520-detect-capital](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0557-reverse-words-in-a-string-iii) |
