@@ -61,6 +61,7 @@ LeetCode-Solutions/
 | [0070-climbing-stairs](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
+| [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -233,6 +234,7 @@ LeetCode-Solutions/
 | [0290-word-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0402-remove-k-digits) |
+| [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0459-repeated-substring-pattern) |
 | [0520-detect-capital](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0520-detect-capital) |
@@ -471,6 +473,7 @@ LeetCode-Solutions/
 | ------- |
 | [0043-multiply-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0043-multiply-strings) |
 | [0068-text-justification](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0068-text-justification) |
+| [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0844-backspace-string-compare](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0844-backspace-string-compare) |
 | [3612-process-string-with-special-operations-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3612-process-string-with-special-operations-i) |
 ## Enumeration
