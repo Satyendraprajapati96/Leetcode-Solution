@@ -126,6 +126,7 @@ LeetCode-Solutions/
 | [0493-reverse-pairs](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0493-reverse-pairs) |
 | [0561-array-partition](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0724-find-pivot-index) |
@@ -276,6 +277,7 @@ LeetCode-Solutions/
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0290-word-pattern) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [0859-buddy-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
@@ -293,6 +295,7 @@ LeetCode-Solutions/
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0561-array-partition](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0561-array-partition) |
+| [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0658-find-k-closest-elements) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
@@ -394,6 +397,7 @@ LeetCode-Solutions/
 | [0401-binary-watch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0401-binary-watch) |
 | [0461-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0461-hamming-distance) |
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
+| [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 ## Euclidean Algorithm
