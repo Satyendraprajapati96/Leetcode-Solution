@@ -113,6 +113,7 @@ LeetCode-Solutions/
 | [0049-group-anagrams](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0068-text-justification) |
 | [0078-subsets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0078-subsets) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0209-minimum-size-subarray-sum) |
@@ -171,6 +172,7 @@ LeetCode-Solutions/
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0004-median-of-two-sorted-arrays) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0190-reverse-bits) |
@@ -181,6 +183,7 @@ LeetCode-Solutions/
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0110-balanced-binary-tree) |
 ## Depth-First Search
 |  |
@@ -197,6 +200,7 @@ LeetCode-Solutions/
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0110-balanced-binary-tree) |
 ## Two Pointers
 |  |
@@ -508,4 +512,8 @@ LeetCode-Solutions/
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0005-longest-palindromic-substring) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
