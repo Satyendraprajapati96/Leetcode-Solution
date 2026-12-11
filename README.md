@@ -139,6 +139,7 @@ LeetCode-Solutions/
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1539-kth-missing-positive-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1598-crawler-log-folder](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1598-crawler-log-folder) |
+| [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1995-count-special-quadruplets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1995-count-special-quadruplets) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
