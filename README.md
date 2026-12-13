@@ -406,6 +406,7 @@ LeetCode-Solutions/
 | [0022-generate-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0046-permutations) |
+| [0077-combinations](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0093-restore-ip-addresses) |
 | [0401-binary-watch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0401-binary-watch) |
