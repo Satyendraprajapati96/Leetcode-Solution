@@ -110,6 +110,7 @@ LeetCode-Solutions/
 | [0039-combination-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0068-text-justification) |
 | [0074-search-a-2d-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
@@ -315,6 +316,7 @@ LeetCode-Solutions/
 | ------- |
 | [0016-3sum-closest](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
@@ -406,6 +408,7 @@ LeetCode-Solutions/
 | [0022-generate-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0093-restore-ip-addresses) |
