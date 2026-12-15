@@ -257,6 +257,7 @@ LeetCode-Solutions/
 | [0097-interleaving-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0125-valid-palindrome) |
 | [0290-word-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0402-remove-k-digits) |
 | [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
@@ -301,6 +302,7 @@ LeetCode-Solutions/
 | [0202-happy-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0648-replace-words) |
@@ -331,6 +333,7 @@ LeetCode-Solutions/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
