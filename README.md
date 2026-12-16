@@ -64,6 +64,7 @@ LeetCode-Solutions/
 | [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
+| [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1323-maximum-69-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1323-maximum-69-number) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1759-count-number-of-homogenous-substrings) |
@@ -82,6 +83,7 @@ LeetCode-Solutions/
 | [0338-counting-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
+| [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 ## Recursion
 |  |
@@ -137,6 +139,7 @@ LeetCode-Solutions/
 | [0848-shifting-letters](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0848-shifting-letters) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0944-delete-columns-to-make-sorted) |
+| [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1539-kth-missing-positive-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1539-kth-missing-positive-number) |
@@ -308,6 +311,7 @@ LeetCode-Solutions/
 | [0648-replace-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0648-replace-words) |
 | [0859-buddy-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1995-count-special-quadruplets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1995-count-special-quadruplets) |
@@ -416,6 +420,7 @@ LeetCode-Solutions/
 | [0078-subsets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0093-restore-ip-addresses) |
 | [0401-binary-watch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0401-binary-watch) |
+| [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 ## Bit Manipulation
 |  |
@@ -432,6 +437,7 @@ LeetCode-Solutions/
 | [0461-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0461-hamming-distance) |
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
 | [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
+| [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 ## Euclidean Algorithm
@@ -534,6 +540,7 @@ LeetCode-Solutions/
 ## Bitmask
 |  |
 | ------- |
+| [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 ## Manacher
 |  |
