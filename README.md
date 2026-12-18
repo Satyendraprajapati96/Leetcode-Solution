@@ -145,6 +145,7 @@ LeetCode-Solutions/
 | [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1528-shuffle-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1528-shuffle-string) |
 | [1539-kth-missing-positive-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [1598-crawler-log-folder](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1598-crawler-log-folder) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
@@ -282,6 +283,7 @@ LeetCode-Solutions/
 | [0944-delete-columns-to-make-sorted](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0944-delete-columns-to-make-sorted) |
 | [1021-remove-outermost-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1021-remove-outermost-parentheses) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1528-shuffle-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1528-shuffle-string) |
 | [1544-make-the-string-great](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1598-crawler-log-folder) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
