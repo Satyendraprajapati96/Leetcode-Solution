@@ -156,6 +156,7 @@ LeetCode-Solutions/
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2256-minimum-average-difference](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2256-minimum-average-difference) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
+| [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
@@ -342,6 +343,7 @@ LeetCode-Solutions/
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 ## Counting
 |  |
 | ------- |
