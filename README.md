@@ -159,6 +159,7 @@ LeetCode-Solutions/
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
 |  |
@@ -218,6 +219,7 @@ LeetCode-Solutions/
 | [0104-maximum-depth-of-binary-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0993-cousins-in-binary-tree) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Binary Tree
 |  |
 | ------- |
@@ -326,6 +328,7 @@ LeetCode-Solutions/
 | [1995-count-special-quadruplets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1995-count-special-quadruplets) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Sorting
 |  |
 | ------- |
@@ -375,6 +378,7 @@ LeetCode-Solutions/
 | [0036-valid-sudoku](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0074-search-a-2d-matrix) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Sliding Window
 |  |
 | ------- |
@@ -456,6 +460,7 @@ LeetCode-Solutions/
 | [0996-number-of-squareful-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0996-number-of-squareful-arrays) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Euclidean Algorithm
 |  |
 | ------- |
