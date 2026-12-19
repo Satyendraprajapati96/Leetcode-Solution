@@ -275,6 +275,7 @@ LeetCode-Solutions/
 | [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0459-repeated-substring-pattern) |
+| [0482-license-key-formatting](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0648-replace-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0648-replace-words) |
