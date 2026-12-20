@@ -300,6 +300,7 @@ LeetCode-Solutions/
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
 | [3340-check-balanced-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3340-check-balanced-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3612-process-string-with-special-operations-i) |
+| [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
 ## Trie
 |  |
 | ------- |
