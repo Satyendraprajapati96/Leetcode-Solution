@@ -133,6 +133,7 @@ LeetCode-Solutions/
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
 | [0493-reverse-pairs](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0493-reverse-pairs) |
 | [0561-array-partition](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0561-array-partition) |
+| [0594-longest-harmonious-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0648-replace-words) |
@@ -324,6 +325,7 @@ LeetCode-Solutions/
 | [0347-top-k-frequent-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0594-longest-harmonious-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [0648-replace-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0648-replace-words) |
 | [0859-buddy-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0859-buddy-strings) |
@@ -351,6 +353,7 @@ LeetCode-Solutions/
 | [0347-top-k-frequent-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0561-array-partition) |
+| [0594-longest-harmonious-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0658-find-k-closest-elements) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -363,6 +366,7 @@ LeetCode-Solutions/
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0383-ransom-note) |
+| [0594-longest-harmonious-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
@@ -392,6 +396,7 @@ LeetCode-Solutions/
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0209-minimum-size-subarray-sum) |
+| [0594-longest-harmonious-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0658-find-k-closest-elements) |
 ## Heap (Priority Queue)
