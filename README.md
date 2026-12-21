@@ -160,6 +160,7 @@ LeetCode-Solutions/
 | [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
@@ -334,6 +335,7 @@ LeetCode-Solutions/
 | [1995-count-special-quadruplets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1995-count-special-quadruplets) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
+| [3471-find-the-largest-almost-missing-integer](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Sorting
 |  |
