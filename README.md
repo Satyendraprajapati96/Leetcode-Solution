@@ -159,6 +159,7 @@ LeetCode-Solutions/
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+| [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
@@ -298,6 +299,7 @@ LeetCode-Solutions/
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
+| [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
 | [3340-check-balanced-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3340-check-balanced-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3612-process-string-with-special-operations-i) |
 | [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
@@ -552,6 +554,7 @@ LeetCode-Solutions/
 | [0068-text-justification](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0068-text-justification) |
 | [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0844-backspace-string-compare](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0844-backspace-string-compare) |
+| [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
 | [3612-process-string-with-special-operations-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3612-process-string-with-special-operations-i) |
 ## Enumeration
 |  |
