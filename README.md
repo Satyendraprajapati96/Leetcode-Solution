@@ -310,6 +310,7 @@ LeetCode-Solutions/
 | [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
 | [3340-check-balanced-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3340-check-balanced-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3612-process-string-with-special-operations-i) |
+| [3714-longest-balanced-substring-ii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3714-longest-balanced-substring-ii) |
 | [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
 ## Trie
 |  |
@@ -345,6 +346,7 @@ LeetCode-Solutions/
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3714-longest-balanced-substring-ii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3714-longest-balanced-substring-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -533,6 +535,7 @@ LeetCode-Solutions/
 | [2256-minimum-average-difference](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2256-minimum-average-difference) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
+| [3714-longest-balanced-substring-ii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3714-longest-balanced-substring-ii) |
 ## Pigeonhole Principle
 |  |
 | ------- |
