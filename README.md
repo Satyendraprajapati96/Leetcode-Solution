@@ -74,6 +74,7 @@ LeetCode-Solutions/
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2413-smallest-even-multiple](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2413-smallest-even-multiple) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2652-sum-multiples](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2652-sum-multiples) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
 | [3870-count-commas-in-range](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3870-count-commas-in-range) |
 ## Dynamic Programming
