@@ -62,6 +62,7 @@ LeetCode-Solutions/
 | [0202-happy-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0326-power-of-three) |
 | [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
@@ -97,6 +98,7 @@ LeetCode-Solutions/
 | [0021-merge-two-sorted-lists](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0021-merge-two-sorted-lists) |
 | [0231-power-of-two](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
