@@ -60,6 +60,7 @@ LeetCode-Solutions/
 | [0069-sqrtx](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
@@ -94,6 +95,7 @@ LeetCode-Solutions/
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0021-merge-two-sorted-lists) |
+| [0231-power-of-two](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -485,6 +487,7 @@ LeetCode-Solutions/
 | [0136-single-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0338-counting-bits) |
