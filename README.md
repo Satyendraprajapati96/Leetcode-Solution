@@ -63,6 +63,7 @@ LeetCode-Solutions/
 | [0231-power-of-two](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0415-add-strings) |
 | [0477-total-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
@@ -99,6 +100,7 @@ LeetCode-Solutions/
 | [0231-power-of-two](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -493,6 +495,7 @@ LeetCode-Solutions/
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0401-binary-watch) |
 | [0461-hamming-distance](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0476-number-complement) |
