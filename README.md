@@ -78,6 +78,7 @@ LeetCode-Solutions/
 | [2413-smallest-even-multiple](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2413-smallest-even-multiple) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2652-sum-multiples) |
+| [2864-maximum-odd-binary-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2864-maximum-odd-binary-number) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
 | [3870-count-commas-in-range](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3870-count-commas-in-range) |
 ## Dynamic Programming
@@ -319,6 +320,7 @@ LeetCode-Solutions/
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
+| [2864-maximum-odd-binary-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2864-maximum-odd-binary-number) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
 | [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
 | [3340-check-balanced-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3340-check-balanced-string) |
@@ -448,6 +450,7 @@ LeetCode-Solutions/
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [2864-maximum-odd-binary-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2864-maximum-odd-binary-number) |
 ## Monotonic Stack
 |  |
 | ------- |
