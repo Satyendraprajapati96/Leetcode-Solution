@@ -82,6 +82,7 @@ LeetCode-Solutions/
 | [2652-sum-multiples](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2652-sum-multiples) |
 | [2864-maximum-odd-binary-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2864-maximum-odd-binary-number) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3870-count-commas-in-range](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3870-count-commas-in-range) |
 ## Dynamic Programming
 |  |
@@ -609,6 +610,7 @@ LeetCode-Solutions/
 | [0844-backspace-string-compare](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0844-backspace-string-compare) |
 | [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
 | [3612-process-string-with-special-operations-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3612-process-string-with-special-operations-i) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## Enumeration
 |  |
 | ------- |
