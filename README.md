@@ -178,6 +178,7 @@ LeetCode-Solutions/
 | [2559-count-vowel-strings-in-ranges](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3248-snake-in-matrix](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3248-snake-in-matrix) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -365,6 +366,7 @@ LeetCode-Solutions/
 | [1995-count-special-quadruplets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1995-count-special-quadruplets) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3714-longest-balanced-substring-ii](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3714-longest-balanced-substring-ii) |
@@ -403,6 +405,7 @@ LeetCode-Solutions/
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Stack
 |  |
 | ------- |
