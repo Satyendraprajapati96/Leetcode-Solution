@@ -177,6 +177,7 @@ LeetCode-Solutions/
 | [2256-minimum-average-difference](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2256-minimum-average-difference) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2540-minimum-common-value](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2540-minimum-common-value) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
@@ -208,6 +209,7 @@ LeetCode-Solutions/
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1539-kth-missing-positive-number) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2540-minimum-common-value](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2540-minimum-common-value) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -275,6 +277,7 @@ LeetCode-Solutions/
 | [0658-find-k-closest-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0658-find-k-closest-elements) |
 | [0844-backspace-string-compare](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0977-squares-of-a-sorted-array) |
+| [2540-minimum-common-value](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2540-minimum-common-value) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String
 |  |
@@ -367,6 +370,7 @@ LeetCode-Solutions/
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1995-count-special-quadruplets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1995-count-special-quadruplets) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2540-minimum-common-value](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2540-minimum-common-value) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
