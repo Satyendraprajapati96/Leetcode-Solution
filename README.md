@@ -136,6 +136,7 @@ LeetCode-Solutions/
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
@@ -301,6 +302,7 @@ LeetCode-Solutions/
 | [0093-restore-ip-addresses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0125-valid-palindrome) |
+| [0179-largest-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0290-word-pattern](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0392-is-subsequence) |
@@ -389,6 +391,7 @@ LeetCode-Solutions/
 | [0049-group-anagrams](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
@@ -463,6 +466,7 @@ LeetCode-Solutions/
 ## Greedy
 |  |
 | ------- |
+| [0179-largest-number](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0179-largest-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0334-increasing-triplet-subsequence) |
 | [0402-remove-k-digits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0402-remove-k-digits) |
 | [0561-array-partition](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0561-array-partition) |
