@@ -324,6 +324,7 @@ LeetCode-Solutions/
 | [1528-shuffle-string](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1528-shuffle-string) |
 | [1544-make-the-string-great](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1598-crawler-log-folder) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -432,6 +433,7 @@ LeetCode-Solutions/
 | [1021-remove-outermost-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1021-remove-outermost-parentheses) |
 | [1544-make-the-string-great](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1598-crawler-log-folder) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Matrix
 |  |
 | ------- |
@@ -546,6 +548,7 @@ LeetCode-Solutions/
 | ------- |
 | [0022-generate-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Linked List
 |  |
 | ------- |
