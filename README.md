@@ -178,6 +178,7 @@ LeetCode-Solutions/
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [2256-minimum-average-difference](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2256-minimum-average-difference) |
 | [2305-fair-distribution-of-cookies](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2305-fair-distribution-of-cookies) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -384,6 +385,7 @@ LeetCode-Solutions/
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1995-count-special-quadruplets](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1995-count-special-quadruplets) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [2540-minimum-common-value](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2540-minimum-common-value) |
 | [2947-count-beautiful-substrings-i](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2947-count-beautiful-substrings-i) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -415,6 +417,7 @@ LeetCode-Solutions/
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2195-append-k-integers-with-minimal-sum) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 ## Counting
 |  |
@@ -428,6 +431,7 @@ LeetCode-Solutions/
 | [1657-determine-if-two-strings-are-close](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1657-determine-if-two-strings-are-close) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/2248-intersection-of-multiple-arrays) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Satyendraprajapati96/Leetcode-Solution/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Stack
 |  |
